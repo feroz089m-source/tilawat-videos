@@ -102,7 +102,7 @@ html,body{{margin:0;width:1080px;height:1920px;background:transparent;overflow:h
 if LONG:
     CSS = CSS.replace('width:1080px;height:1920px', 'width:1920px;height:1080px').replace('left:60px;right:60px;top:500px;height:900px', 'left:140px;right:140px;top:200px;height:760px')
     CSS = CSS.replace('.hd{{', '.hd{{').replace('top:150px;left:0;right:0;text-align:center;font-family:AB;font-size:100px', 'top:28px;left:0;right:0;text-align:center;font-family:AB;font-size:64px')
-    CSS = CSS.replace('top:290px;left:0;right:0;text-align:center;font-family:NQ;font-size:42px', 'top:118px;left:0;right:0;text-align:center;font-family:EN;font-size:26px')
+    CSS = CSS.replace('top:290px;left:0;right:0;text-align:center;font-family:EN;font-size:36px', 'top:118px;left:0;right:0;text-align:center;font-family:EN;font-size:26px')
     CSS = CSS.replace('top:380px;left:50%', 'top:180px;left:50%').replace('font-size:100px;line-height:1.85', 'font-size:84px;line-height:1.8')
 FIT = """()=>{const a=document.querySelector('.ar'),u=document.querySelector('.ur');let fa=FA,fu=52;
 for(let i=0;i<80;i++){if(a.offsetHeight+u.offsetHeight+36<=HT&&a.offsetHeight<=AH)break;
